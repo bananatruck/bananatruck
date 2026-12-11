@@ -54,7 +54,7 @@ git push -u origin main --force
 
 ## Notes
 
-- The README image links to `https://bananatruck.site`.
+- The README image links to `https://keshavjindal.dev`.
 - The SVG defaults to `light_mode.svg`.
 - The dark SVG is included only as an optional generated asset.
 - No GitHub token is required.

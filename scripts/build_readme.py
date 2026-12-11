@@ -263,7 +263,7 @@ def write_readme(config: dict[str, Any]) -> None:
     username = config.get("username", "bananatruck")
     repo = config.get("repo", f"{username}/{username}")
     name = config.get("name", "Keshav Jindal")
-    portfolio_url = config.get("portfolio_url", "https://www.bananatruck.site/#about")
+    portfolio_url = config.get("portfolio_url", "https://keshavjindal.dev/#about")
 
     readme = f'''<a href="{portfolio_url}">
   <img alt="{html.escape(name)}'s GitHub Profile README" src="https://raw.githubusercontent.com/{repo}/main/dark_mode.svg">

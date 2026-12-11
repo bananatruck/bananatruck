@@ -269,6 +269,10 @@ def write_readme(config: dict[str, Any]) -> None:
   <img alt="{html.escape(name)}'s GitHub Profile README" src="https://raw.githubusercontent.com/{repo}/main/dark_mode.svg">
 </a>
 '''
+    # The card comes first; README.body.md (projects and contact) is appended as plain Markdown.
+    body = ROOT / "README.body.md"
+    if body.exists():
+        readme += "\n" + body.read_text(encoding="utf-8")
     (ROOT / "README.md").write_text(readme, encoding="utf-8")
 
 

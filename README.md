@@ -2,6 +2,13 @@
   <img alt="Keshav Jindal's GitHub Profile README" src="https://raw.githubusercontent.com/bananatruck/bananatruck/main/dark_mode.svg">
 </a>
 
+Full stack and AI systems engineer in Long Beach, CA. Most of what I build checks whether software, or an AI agent, did what it says it did.
+
+CS at Cal State Long Beach (Honors Program), graduating May 2027. Open to new opportunities.
+
+## Selected work
+
+| Project | What it is | Links |
 |---|---|---|
 | Luyten | Automated month-end close where finance agents can only propose and the database enforces approval. Winner, SpacetimeDB sponsor track, Cal Hacks 13.0 (team of three). | [repo](https://github.com/3nvyx/luyten) / [demo](https://3nvyx.github.io/luyten/) |
 | G.A.T.E.S. | Validity layer that traces every number a research agent reports to a hashed execution run. Paper pending peer review. | [write-up](https://keshavjindal.dev/research) |
